@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1A5276"/>
+      <stop offset="100%" style="stop-color:#154360"/>
+    </linearGradient>
+    <linearGradient id="fish" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#48C9B0"/>
+      <stop offset="100%" style="stop-color:#1ABC9C"/>
+    </linearGradient>
+  </defs>
+  <!-- Background circle -->
+  <circle cx="54" cy="54" r="50" fill="url(#bg)"/>
+  <!-- Fish tail -->
+  <path d="M30,40 L14,30 L20,50 L14,70 L30,60 Z" fill="#1ABC9C" opacity="0.9"/>
+  <!-- Fish body -->
+  <path d="M38,38 Q28,54 38,70 L68,50 Z" fill="url(#fish)"/>
+  <!-- Fish fin -->
+  <path d="M42,38 Q46,33 52,35 L46,42 Z" fill="#1ABC9C" opacity="0.8"/>
+  <!-- Fish eye outer -->
+  <circle cx="44" cy="48" r="3.5" fill="#FFFFFF"/>
+  <!-- Fish eye inner -->
+  <circle cx="44" cy="48" r="1.8" fill="#17202A"/>
+  <!-- Book left page -->
+  <path d="M40,36 L54,36 L54,64 L40,64 Z" fill="#FFFFFF" rx="1"/>
+  <!-- Book spine -->
+  <line x1="54" y1="36" x2="54" y2="64" stroke="#BDC3C7" stroke-width="0.5"/>
+  <!-- Book right page -->
+  <path d="M54,36 L68,36 L68,64 L54,64 Z" fill="#F2F3F4"/>
+  <!-- Text lines left -->
+  <line x1="44" y1="42" x2="51" y2="42" stroke="#5D6D7E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="44" y1="46" x2="51" y2="46" stroke="#5D6D7E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="44" y1="50" x2="51" y2="50" stroke="#5D6D7E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="44" y1="54" x2="51" y2="54" stroke="#5D6D7E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="44" y1="58" x2="51" y2="58" stroke="#5D6D7E" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Text lines right -->
+  <line x1="58" y1="42" x2="65" y2="42" stroke="#5D6D7E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="58" y1="46" x2="65" y2="46" stroke="#5D6D7E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="58" y1="50" x2="65" y2="50" stroke="#5D6D7E" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="58" y1="54" x2="65" y2="54" stroke="#5D6D7E" stroke-width="1.2" stroke-linecap="round"/>
+  <!-- Cloud accent -->
+  <path d="M74,46 Q78,40 84,44 Q88,40 92,46 Q96,50 90,54 L74,54 Z" fill="#FFFFFF" opacity="0.15"/>
+</svg>
